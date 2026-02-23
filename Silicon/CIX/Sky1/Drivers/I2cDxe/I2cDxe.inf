@@ -35,6 +35,7 @@
 
 [Guids]
   gCixI2cDevicePathGuid
+  gEfiEventVirtualAddressChangeGuid
 
 [Packages]
   MdeModulePkg/MdeModulePkg.dec

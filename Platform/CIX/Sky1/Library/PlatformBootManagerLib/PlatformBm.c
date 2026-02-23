@@ -824,7 +824,7 @@ PlatformBootManagerBeforeConsole (
   //
   // Process TPM PPI request; this may require keyboard input
   //
-  Tcg2PhysicalPresenceLibProcessRequest (NULL);
+//   Tcg2PhysicalPresenceLibProcessRequest (NULL);
 
   //
   // Register platform-specific boot options and keyboard shortcuts.

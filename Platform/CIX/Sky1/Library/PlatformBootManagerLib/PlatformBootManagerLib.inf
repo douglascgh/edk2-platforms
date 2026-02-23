@@ -55,7 +55,6 @@
   UefiLib
   UefiRuntimeServicesTableLib
   PostCodeLib
-  Tcg2PhysicalPresenceLib
 
 [FeaturePcd]
   gEfiMdePkgTokenSpaceGuid.PcdUgaConsumeSupport

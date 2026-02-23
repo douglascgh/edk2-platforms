@@ -93,16 +93,16 @@ UpdateTypecPhy (
   UINTN               PhyIndex         = 0;
   TYPEC_PHY_PROTOCOL  *TypecPhy;
 
-  Status = RedriverSetConf(TypcPhyIdx, PortState.Mode, PortState.Orientation);
-  if (EFI_ERROR (Status) && Status != EFI_UNSUPPORTED) {
-    DebugPrint (
-      DEBUG_ERROR,
-      "Redriver Device %d update conf %r\n",
-      TypcPhyIdx,
-      Status
-      );
-    return Status;
-  }
+//   Status = RedriverSetConf(TypcPhyIdx, PortState.Mode, PortState.Orientation);
+//   if (EFI_ERROR (Status) && Status != EFI_UNSUPPORTED) {
+//     DebugPrint (
+//       DEBUG_ERROR,
+//       "Redriver Device %d update conf %r\n",
+//       TypcPhyIdx,
+//       Status
+//       );
+//     return Status;
+//   }
 
   DEBUG ((
     DEBUG_INFO,
